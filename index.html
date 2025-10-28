@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nerix - L'innovation au service de votre IT</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="assets/images/ri.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <img src="assets/images/ri.png" alt="Loading" class="loading-logo">
+        <div class="loading-bar">
+            <div class="loading-progress" id="loadingProgress"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <a href="index.html" class="logo">
+            <img src="assets/images/ri.png" alt="Logo" class="logo-img">
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">Accueil</a>
+            
+            <div class="dropdown">
+                <a href="solutions.html">Solutions <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="solutions.html#lifesaver">LIFESAVER</a>
+                    <a href="solutions.html#hexacore">HEXACORE</a>
+                    <a href="solutions.html#lab">NERIX LAB</a>
+                    <a href="solutions.html#connect">NERIX CONNECT</a>
+                    <a href="solutions.html#ai">NERIX.AI</a>
+                </div>
+            </div>
+            
+            <a href="service.html">Services</a>
+            <a href="apropos.html">À propos</a>
+            <a href="contact.html">Contact</a>
+            <a href="recru.html">Carrières</a>
+            <a href="nerixstore.html">TechStore</a>
+        </nav>
+        
+        <div class="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </header>
+
+    <!-- Video Background -->
+    <div class="video-background">
+        <video autoplay muted loop id="bgVideo">
+            <source src="assets/videos/backg.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+        
+        <canvas id="particle-canvas"></canvas>
+        
+        <!-- Hero Content -->
+       <div class="hero-content">
+    <h1>NERIX</h1>
+    <p>Chez NERIX, nous bâtissons un écosystème numérique intelligent, inclusif et éthique, propulsé par le code, l’IA avancée et le design de pointe.
+Nous plaçons l’innovation au service de votre IT pour transformer vos systèmes en leviers de performance durable.
+Nos solutions allient haute technologie, impact sociétal et accessibilité.
+Ensemble, créons un futur où le digital est synonyme de progrès humain.</p>
+    
+    <div class="btn-container">
+        <a href="solutions.html" class="btn btn-primary">Nos Solutions</a>
+        <a href="contact.html" class="btn btn-secondary">Nous Contacter</a>
+    </div>
+</div>
+
+        
+      
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+   
+<script src="js/main.js"></script>
+</body>
+</html>
